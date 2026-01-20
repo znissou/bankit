@@ -31,12 +31,12 @@ class _HomePageState extends State<HomePage> {
           barItems: [
             BarItem(
               text: 'Home',
-              iconData: Icons.home,
+              iconData: Icons.account_balance_wallet_outlined,
               color: AppColors.navHome,
             ),
             BarItem(
               text: 'Services',
-              iconData: Icons.shopping_cart_outlined,
+              iconData: Icons.grid_view_outlined,
               color: AppColors.navServices,
             ),
             BarItem(
