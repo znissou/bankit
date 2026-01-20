@@ -36,6 +36,39 @@ This UI kit includes beautifully designed screens with both light and dark mode 
 - 🎯 **Modular** - Easy to customize and extend
 - 🔧 **Production-Ready** - Clean code structure and organization
 
+## 📸 Screenshots
+
+### Home / Dashboard
+
+| Light Mode | Dark Mode |
+|------------|-----------|
+| <img src="https://github.com/user-attachments/assets/81610184-f505-43c7-8764-31016aae3cd9" width="250" alt="Home Light"/> | <img src="https://github.com/user-attachments/assets/0f67204a-8fbf-4316-8815-f6447878c464" width="250" alt="Home Dark"/> |
+
+### Services Screen
+
+| Light Mode | Dark Mode |
+|------------|-----------|
+| <img src="https://github.com/user-attachments/assets/f515fdd3-3a33-46ee-96c2-ae2c1630d999" width="250" alt="Services Light"/> | <img src="https://github.com/user-attachments/assets/0de69380-d505-4f6b-a7ed-0936b4b279db" width="250" alt="Services Dark"/> |
+
+### Profile Screen
+
+| Light Mode | Dark Mode |
+|------------|-----------|
+| <img src="assets/screenshots/profile-light.png" width="250" alt="Profile Light"/> | <img src="assets/screenshots/profile-dark.png" width="250" alt="Profile Dark"/> |
+
+### ATM/Store Locator
+
+| Light Mode | Dark Mode |
+|------------|-----------|
+| <img src="assets/screenshots/map-light.png" width="250" alt="Map Light"/> | <img src="assets/screenshots/map-dark.png" width="250" alt="Map Dark"/> |
+
+### Transactions Screen
+
+| Light Mode | Dark Mode |
+|------------|-----------|
+| <img src="assets/screenshots/transactions-light.png" width="250" alt="Transactions Light"/> | <img src="assets/screenshots/transactions-dark.png" width="250" alt="Transactions Dark"/> |
+
+
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -105,38 +138,6 @@ lib/
 ├── extensions.dart           # Dart extensions
 └── main.dart                 # App entry point
 ```
-
-## 📸 Screenshots
-
-### Home / Dashboard
-
-| Light Mode | Dark Mode |
-|------------|-----------|
-| <img src="assets/screenshots/home-light.png" width="250" alt="Home Light"/> | <img src="assets/screenshots/home-dark.png" width="250" alt="Home Dark"/> |
-
-### Profile Screen
-
-| Light Mode | Dark Mode |
-|------------|-----------|
-| <img src="assets/screenshots/profile-light.png" width="250" alt="Profile Light"/> | <img src="assets/screenshots/profile-dark.png" width="250" alt="Profile Dark"/> |
-
-### ATM/Store Locator
-
-| Light Mode | Dark Mode |
-|------------|-----------|
-| <img src="assets/screenshots/map-light.png" width="250" alt="Map Light"/> | <img src="assets/screenshots/map-dark.png" width="250" alt="Map Dark"/> |
-
-### Transactions Screen
-
-| Light Mode | Dark Mode |
-|------------|-----------|
-| <img src="assets/screenshots/transactions-light.png" width="250" alt="Transactions Light"/> | <img src="assets/screenshots/transactions-dark.png" width="250" alt="Transactions Dark"/> |
-
-### Services Screen
-
-| Light Mode | Dark Mode |
-|------------|-----------|
-| <img src="assets/screenshots/services-light.png" width="250" alt="Services Light"/> | <img src="assets/screenshots/services-dark.png" width="250" alt="Services Dark"/> |
 
 ## 🔧 Customization
 
