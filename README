@@ -1,0 +1,207 @@
+# Bankit - Banking UI Kit
+
+<p align="center">
+  <img src="assets/images/app-icon.png" alt="Bankit UI Kit" width="120" height="120"/>
+</p>
+
+<p align="center">
+  <a href="https://flutter.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter">
+  </a>
+  <a href="https://github.com/anis-zouaghi/bankit" target="_blank">
+    <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT">
+  </a>
+</p>
+
+## 📱 About
+
+**Bankit** is a comprehensive Flutter UI kit for banking applications. It provides a complete set of pre-designed screens, widgets, and components that you can use to build your own banking or financial application. This is not a full banking application, but rather a design system and template kit.
+
+### 🎨 What's Included
+
+This UI kit includes beautifully designed screens with both light and dark mode support:
+
+- 📊 **Dashboard/Home Screen** - Financial overview with cards and recent activities
+- 👤 **Profile Screen** - User profile and settings
+- 🏦 **ATM/Store Locator** - Interactive map with location markers
+- 💸 **Transactions Screen** - Transaction history and filtering
+- 🔄 **Transfers Screen** - Send money interface
+- 🧾 **Services Screen** - Additional banking services
+
+### ✨ Key Features
+
+- 🎨 **Beautiful UI** - Modern, clean design following best practices
+- 🌙 **Dark Mode Ready** - Complete light and dark theme support
+- 📱 **Responsive** - Works on mobile and tablet devices
+- 🎯 **Modular** - Easy to customize and extend
+- 🔧 **Production-Ready** - Clean code structure and organization
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Flutter SDK (>= 3.10.0)
+- Dart SDK (>= 3.10.0)
+- Android Studio or VS Code
+
+### Installation
+
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/znissou/bankit.git
+   cd bankit
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   flutter pub get
+   ```
+
+3. **Run the app**
+
+   ```bash
+   flutter run
+   ```
+
+### Building for Production
+
+**Android:**
+
+```bash
+flutter build apk --release
+```
+
+**iOS:**
+
+```bash
+flutter build ios --release
+```
+
+**Web:**
+
+```bash
+flutter build web --release
+```
+
+## 🏗️ Project Structure
+
+```
+lib/
+├── cubits/                    # State management (Cubit pattern)
+│   └── theme_cubit.dart      # Theme state management
+├── models/                    # Data models
+│   ├── atm_model.dart
+│   └── transaction_model.dart
+├── views/                     # UI Screens and pages
+│   ├── home_view/            # Dashboard/Home screen
+│   ├── achats_view/          # Transactions section
+│   ├── magazins/             # ATM/Store locator
+│   └── profile_view/         # User profile
+├── widgets/                   # Reusable UI components
+├── app_theme.dart            # Theme configuration
+├── colors.dart               # Color palette
+├── extensions.dart           # Dart extensions
+└── main.dart                 # App entry point
+```
+
+## 📸 Screenshots
+
+### Home / Dashboard
+
+| Light Mode | Dark Mode |
+|------------|-----------|
+| <img src="assets/screenshots/home-light.png" width="250" alt="Home Light"/> | <img src="assets/screenshots/home-dark.png" width="250" alt="Home Dark"/> |
+
+### Profile Screen
+
+| Light Mode | Dark Mode |
+|------------|-----------|
+| <img src="assets/screenshots/profile-light.png" width="250" alt="Profile Light"/> | <img src="assets/screenshots/profile-dark.png" width="250" alt="Profile Dark"/> |
+
+### ATM/Store Locator
+
+| Light Mode | Dark Mode |
+|------------|-----------|
+| <img src="assets/screenshots/map-light.png" width="250" alt="Map Light"/> | <img src="assets/screenshots/map-dark.png" width="250" alt="Map Dark"/> |
+
+### Transactions Screen
+
+| Light Mode | Dark Mode |
+|------------|-----------|
+| <img src="assets/screenshots/transactions-light.png" width="250" alt="Transactions Light"/> | <img src="assets/screenshots/transactions-dark.png" width="250" alt="Transactions Dark"/> |
+
+### Services Screen
+
+| Light Mode | Dark Mode |
+|------------|-----------|
+| <img src="assets/screenshots/services-light.png" width="250" alt="Services Light"/> | <img src="assets/screenshots/services-dark.png" width="250" alt="Services Dark"/> |
+
+## 🔧 Customization
+
+
+### Customizing Colors
+
+Edit `lib/colors.dart` to match your brand:
+
+```dart
+class AppColors {
+  static const primary = Color(0xFF02569B);
+  static const secondary = Color(0xFF1282A2);
+  // ... customize other colors
+}
+```
+
+### Customizing Theme
+
+Edit `lib/app_theme.dart` to adjust the theme:
+
+```dart
+ThemeData get lightTheme {
+  return ThemeData(
+    brightness: Brightness.light,
+    primaryColor: AppColors.primary,
+    // ... customize theme
+  );
+}
+```
+
+## 🛠️ Built With
+
+- [**Flutter**](https://flutter.dev) - UI framework
+- [**BLoC**](https://bloclibrary.dev) - State management
+- [**Flutter Map**](https://pub.dev/packages/flutter_map) - Interactive maps
+- [**Hydrated Bloc**](https://pub.dev/packages/hydrated_bloc) - Persisted state management
+
+## 📦 Dependencies
+
+```yaml
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.3
+  hydrated_bloc: ^9.1.2
+  flutter_map: ^7.0.2
+  latlong2: ^4.1.0
+```
+
+
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+
+
+## 📞 Contact
+
+**Anis Zouaghi** - [anis@zouaghi.dev](mailto:anis@zouaghi.dev)
+
+Project Link: [https://github.com/znissou/bankit](https://github.com/znissou/bankit)
+
+---
+
+<p align="center">
+  Made with ❤️ by <a href="https://github.com/znissou">Anis Zouaghi</a>
+</p>
