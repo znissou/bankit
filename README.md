@@ -1,4 +1,5 @@
-# Bankit - Banking UI Kit
+# Bankit - Banking UI Kit [![Live Demo](https://img.shields.io/badge/Live-Demo-6366F1?style=for-the-badge)](https://zouaghi.dev/demos/bankit/)
+
 
 <p align="center">
   <img src="assets/images/app-icon.png" alt="Bankit UI Kit" width="120" height="120"/>
@@ -12,6 +13,8 @@
     <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT">
   </a>
 </p>
+
+
 
 ## 📱 About
 
