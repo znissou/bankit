@@ -54,19 +54,19 @@ This UI kit includes beautifully designed screens with both light and dark mode 
 
 | Light Mode | Dark Mode |
 |------------|-----------|
-| <img src="assets/screenshots/profile-light.png" width="250" alt="Profile Light"/> | <img src="assets/screenshots/profile-dark.png" width="250" alt="Profile Dark"/> |
+| <img src="https://github.com/user-attachments/assets/5d21c786-c016-44fb-a8a4-59f85bbffafc" width="250" alt="Profile Light"/> | <img src="https://github.com/user-attachments/assets/51738311-c581-40a4-bf0c-59c499d5a244" width="250" alt="Profile Dark"/> |
 
 ### ATM/Store Locator
 
 | Light Mode | Dark Mode |
 |------------|-----------|
-| <img src="assets/screenshots/map-light.png" width="250" alt="Map Light"/> | <img src="assets/screenshots/map-dark.png" width="250" alt="Map Dark"/> |
+| <img src="https://github.com/user-attachments/assets/407ba308-e986-48a0-8c6c-97341c717330" width="250" alt="Map Light"/> | <img src="https://github.com/user-attachments/assets/7f101e1c-98ab-45ac-ad68-748a70fbeb0d" width="250" alt="Map Dark"/> |
 
 ### Transactions Screen
 
 | Light Mode | Dark Mode |
 |------------|-----------|
-| <img src="assets/screenshots/transactions-light.png" width="250" alt="Transactions Light"/> | <img src="assets/screenshots/transactions-dark.png" width="250" alt="Transactions Dark"/> |
+| <img src="https://github.com/user-attachments/assets/65536adc-c210-412b-a70f-62a6fdcfd96f" width="250" alt="Transactions Light"/> | <img src="https://github.com/user-attachments/assets/4940f899-75ef-497d-88bf-13e619338569" width="250" alt="Transactions Dark"/> |
 
 
 ## 🚀 Getting Started
