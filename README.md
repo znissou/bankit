@@ -9,7 +9,7 @@
   <a href="https://flutter.dev" target="_blank">
     <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter">
   </a>
-  <a href="https://github.com/anis-zouaghi/bankit" target="_blank">
+  <a href="https://github.com/znissou/bankit/blob/main/LICENSE" target="_blank">
     <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT">
   </a>
 </p>
